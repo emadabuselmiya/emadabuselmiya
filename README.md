@@ -1,16 +1,22 @@
-## Hi there 👋
+![Emad Abuselmiya, Senior Full Stack Developer](banner.png)
 
-<!--
-**emadabuselmiya/emadabuselmiya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Emad
 
-Here are some ideas to get you started:
+Senior Full Stack Developer. I've spent the last 5+ years building web platforms with Laravel, mostly the kind that have to stay up because people use them every day.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Things I've built
+
+- **Food delivery platform**: multi-vendor ordering for 300+ restaurants, around 50K orders a month, 5 payment methods. Ran in production for 4 years.
+- **Pharmacy POS**: sales, inventory and prescriptions for 200 pharmacies.
+- **E-learning platform**: courses, lessons and exams for 22,000+ students.
+- **Restaurant management SaaS**: orders, staff, inventory and QR menus.
+
+Most of this is private client work, so the code isn't here. Happy to walk through any of it.
+
+## What I work with
+
+**Backend:** PHP, Laravel, REST APIs, MySQL, PostgreSQL**Frontend:** React, Next.js, Blade, Livewire**Ops:** Linux, Nginx, AWS, Git
+
+## Reach me
+
+[LinkedIn](https://linkedin.com/in/emadabuselmiya) · [X](https://x.com/emadabuselmiya)
